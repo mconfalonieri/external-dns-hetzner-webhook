@@ -1,5 +1,3 @@
-codeberg.org/miekg/dns v0.6.146 h1:7/cOC7/0OjXuQPZYwdLcVBzUJkrycFOu0HrJOtrKd/k=
-codeberg.org/miekg/dns v0.6.146/go.mod h1:GZQYwBsgLFxE+NImBtNZH/eph/CHD8oHuFVGOLHuaos=
 codeberg.org/miekg/dns v0.6.157 h1:RQDi+efeIdyQuxaS7fdO4fvPgfo7NmIyM9F3R/431ks=
 codeberg.org/miekg/dns v0.6.157/go.mod h1:GZQYwBsgLFxE+NImBtNZH/eph/CHD8oHuFVGOLHuaos=
 github.com/Masterminds/semver/v3 v3.4.0 h1:Zog+i5UMtVoCU8oKka5P7i9q9HgrJeGzI9SA1Xbatp0=
